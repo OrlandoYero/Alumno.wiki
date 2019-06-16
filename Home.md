@@ -2,6 +2,7 @@
 Realizado con Asp.Net Core 2.1 (MVC)
 
 Esta aplicación puede ser cargada con el IDE Visual Studio o con IIS Express.
+* StartUp Project: Alumno.Presentation
 
 ### Pasos para la inicialización de los datos
 1. Cuando el usuario inicie la aplicación le aparecerá un input para que teclea la dirección en disco del fichero con el que se desea trabajar. Posteriormente presiona el botón, el cual enviará al servidor dicha dirección.
