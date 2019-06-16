@@ -22,5 +22,5 @@ Se visualizará las estadísticas de la aplicación
 * Tabla con las frecuencias de las notas
 
 ### Clima
-La aplicación posee información del clima mostrada en la sessión inmediata inferior al nav bar
+* La aplicación posee información del clima mostrada en la sessión inmediata inferior al nav bar
 
