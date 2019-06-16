@@ -38,3 +38,4 @@ Se visualizará las estadísticas de las notas de los estudiantes
 ### Clima
 * La aplicación posee información del clima mostrada en la sessión inmediata inferior al nav bar
 
+![Clima](https://user-images.githubusercontent.com/11047149/59570959-7dec8b80-906d-11e9-9cd4-3a7038e03b31.png)
